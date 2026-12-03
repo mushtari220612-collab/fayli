@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="4"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 08:52:17 "/>
+        <attribute name="created" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0wMTsiMDg6Mzc6MDEgIjsyNzMx"/>
+        <attribute name="edited" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0wMTsiMDg6NTI6MTcgIjsxOzI4NDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I" type="Integer" array="False" size=""/>
+            <input variable="I"/>
+            <for variable="I" start="2" end="20" direction="inc" step="2"/>
+            <output expression="I" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

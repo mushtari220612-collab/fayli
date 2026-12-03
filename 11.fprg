@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="10"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 06:26:31 "/>
+        <attribute name="created" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0wMzsiMDY6MDQ6MjAgIjsyNzI2"/>
+        <attribute name="edited" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0wMzsiMDY6MjY6MzEgIjsyOzI4NDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <declare name="sum" type="Real" array="False" size=""/>
+            <declare name="average" type="Real" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="sum" expression="0"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <input variable="x"/>
+            </for>
+            <assign variable="sum" expression="sum+x"/>
+            <assign variable="average" expression="sum/n"/>
+            <output expression="average" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
